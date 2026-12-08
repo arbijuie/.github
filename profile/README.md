@@ -5,7 +5,7 @@ Risk-first tooling for cross-exchange perps funding arbitrage — clear operator
 ## What You Can See Publicly
 
 - **[frontend](https://github.com/arbijuie/frontend)** — public product surface for deals, health, operations, and operator feedback  
-  Live demo: [141-148-244-93.sslip.io](https://141-148-244-93.sslip.io)
+  Live demo: [Arbijuie](http://t.me/arbijuie_bot)
 - **[arbitrage](https://github.com/arbijuie/arbitrage)** — private organization mirror for collaboration, release traceability, and internal workflows (not an open-source dump of the full stack)
 
 ## Latest Public Milestone
