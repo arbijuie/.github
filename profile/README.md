@@ -10,7 +10,7 @@ The former organization monorepo `arbijuie/arbitrage` has been **removed**. Work
 | --- | --- | --- |
 | **[frontend](https://github.com/arbijuie/frontend)** | public | Product UI (Telegram Mini App): deals, health, operations, operator feedback |
 | **[backend](https://github.com/arbijuie/backend)** | private | Screener runtime, API, execution, ops, and engineering docs |
-| **[.github](https://github.com/arbijuie/.github)** | public | Org profile, public release index, and historical wrapper scripts |
+| **[.github](https://github.com/arbijuie/.github)** | public | Org profile and public release index |
 
 Live demo: [Arbijuie](http://t.me/arbijuie_bot)
 
