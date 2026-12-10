@@ -2,11 +2,19 @@
 
 Risk-first tooling for cross-exchange perps funding arbitrage — clear operator workflows, controlled decisions, and measured rollout.
 
-## What You Can See Publicly
+## Repositories
 
-- **[frontend](https://github.com/arbijuie/frontend)** — public product surface for deals, health, operations, and operator feedback  
-  Live demo: [Arbijuie](http://t.me/arbijuie_bot)
-- **[arbitrage](https://github.com/arbijuie/arbitrage)** — private organization mirror for collaboration, release traceability, and internal workflows (not an open-source dump of the full stack)
+The former organization monorepo `arbijuie/arbitrage` has been **removed**. Work happens **directly** in the split repositories:
+
+| Repository | Visibility | Role |
+| --- | --- | --- |
+| **[frontend](https://github.com/arbijuie/frontend)** | public | Product UI (Telegram Mini App): deals, health, operations, operator feedback |
+| **[backend](https://github.com/arbijuie/backend)** | private | Screener runtime, API, execution, ops, and engineering docs |
+| **[.github](https://github.com/arbijuie/.github)** | public | Org profile, public release index, and historical wrapper scripts |
+
+Live demo: [Arbijuie](http://t.me/arbijuie_bot)
+
+A combined local checkout still exists at `C:\Repos\arbitrage` (personal account, tip `3575bd62` at the split). It is **not** an organization repository. New work should land in `arbijuie/frontend` and `arbijuie/backend`.
 
 ## Latest Public Milestone
 
@@ -17,15 +25,15 @@ Live trading with real money stays **off by default**. This milestone is about c
 ## Public Release Streams
 
 - [Frontend releases](https://github.com/arbijuie/frontend/releases) — product-facing timeline and changelog
-- [Core mirror releases](https://github.com/arbijuie/arbitrage/releases) — operational milestones mirrored for organization visibility
 - [Release index](../RELEASES.md) — short public index of recent tags
 
-## Sync (operators)
+Backend operational notes live on [arbijuie/backend](https://github.com/arbijuie/backend) (org members).
 
-How the private monorepo, public frontend, and this profile stay aligned:
+## Layout (operators)
 
-- Instructions: [SYNC.md](../SYNC.md)
-- Ready wrappers (call private-repo tooling): [scripts/](../scripts/)
+How the org is structured today (no monorepo mirror, no `upstream` sync to a deleted repo):
+
+- [SYNC.md](../SYNC.md) — current repository map
 
 ## Why This Matters
 
@@ -36,7 +44,7 @@ Funding markets are fragmented and operationally noisy. Most tooling underinvest
 - Reliability before scale
 - Risk controls before automation depth
 - Measured rollout with audit-friendly changes
-- Transparent communication through public mirrors
+- Transparent communication through the public frontend
 
 ## Current Stage
 
