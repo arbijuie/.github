@@ -1,4 +1,4 @@
-# Arbijuie public release index
+# ARBBIT public release index
 
 Canonical product notes live on **[arbijuie/frontend releases](https://github.com/arbijuie/frontend/releases)**.
 

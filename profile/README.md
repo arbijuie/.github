@@ -1,4 +1,4 @@
-# Arbijuie
+# ARBBIT
 
 Risk-first tooling for cross-exchange perps funding arbitrage — clear operator workflows, controlled decisions, and measured rollout.
 
@@ -12,7 +12,7 @@ The former organization monorepo `arbijuie/arbitrage` has been **removed**. Work
 | **[backend](https://github.com/arbijuie/backend)** | private | Screener runtime, API, execution, ops, and engineering docs |
 | **[.github](https://github.com/arbijuie/.github)** | public | Org profile and public release index |
 
-Live demo: [Arbijuie](http://t.me/arbijuie_bot)
+Live demo: [ARBBIT](http://t.me/arbijuie_bot)
 
 A combined local checkout still exists at `C:\Repos\arbitrage` (personal account, tip `3575bd62` at the split). It is **not** an organization repository. New work should land in `arbijuie/frontend` and `arbijuie/backend`.
 

@@ -1,4 +1,4 @@
-# Organization repository map
+# ARBBIT organization repository map
 
 `arbijuie/arbitrage` (the organization monorepo / `upstream` mirror) has been **deleted**. There is no org-level git sync to keep in date. Develop and push **directly** on:
 
