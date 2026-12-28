@@ -1,4 +1,4 @@
-## This repository is the **GitHub organization profile** for [arbijuie](https://github.com/arbijuie). GitHub renders [`profile/README.md`](profile/README.md) on the organization home page.
+## This repository is the **GitHub organization profile** for ARBBIT ([arbijuie](https://github.com/arbijuie)). GitHub renders [`profile/README.md`](profile/README.md) on the organization home page.
 
 Day-to-day work happens directly in:
 
